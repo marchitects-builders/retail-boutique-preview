@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arden &amp; Co. — Curated Living. Thoughtful Design.</title>
+  <meta name="description" content="Arden & Co. is a lifestyle boutique in Berkeley, CA offering curated clothing, accessories, home goods, and local artisan products.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Arden & Co. — Curated Living. Thoughtful Design.">
+  <meta property="og:description" content="A lifestyle boutique in Berkeley, CA offering curated clothing, accessories, home goods, and local artisan products.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://ardenandco.com">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1604176354204-9268737828e4?w=1200&h=630&fit=crop">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Schema.org JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Store",
+    "name": "Arden & Co.",
+    "description": "A lifestyle boutique in Berkeley, CA offering curated clothing, accessories, home goods, and local artisan products.",
+    "url": "https://ardenandco.com",
+    "telephone": "(510) 555-0142",
+    "email": "hello@ardenandco.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2847 Fourth Street",
+      "addressLocality": "Berkeley",
+      "addressRegion": "CA",
+      "postalCode": "94710",
+      "addressCountry": "US"
+    },
+    "openingHours": [
+      "Mo-Sa 10:00-18:00",
+      "Su 11:00-17:00"
+    ],
+    "priceRange": "$$"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Skip Link -->
+  <a href="#main" class="skip-link">Skip to content</a>
+
+  <!-- ═══════════════════════════════════════ HEADER ═══════════════════════════════════════ -->
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a href="#" class="logo" aria-label="Arden & Co. — Home">
+        <svg width="140" height="28" viewBox="0 0 140 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <text x="0" y="22" font-family="'DM Serif Display', serif" font-size="22" fill="currentColor" letter-spacing="1">Arden</text>
+          <text x="76" y="22" font-family="'Work Sans', sans-serif" font-size="11" font-weight="300" fill="currentColor" letter-spacing="3">&amp; CO.</text>
+        </svg>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul role="list">
+          <li><a href="#products">Shop</a></li>
+          <li><a href="#story">About</a></li>
+          <li><a href="#journal">Journal</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#products" class="btn-shop-now">Shop Now</a>
+        <button class="icon-btn cart-btn" aria-label="Shopping bag (0 items)">
+          <i data-lucide="shopping-bag" aria-hidden="true"></i>
+        </button>
+        <button class="icon-btn menu-toggle" aria-label="Open menu" aria-expanded="false">
+          <i data-lucide="menu" aria-hidden="true"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav aria-label="Mobile navigation">
+        <ul role="list">
+          <li><a href="#products">Shop</a></li>
+          <li><a href="#story">About</a></li>
+          <li><a href="#journal">Journal</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ═══════════════════════════════════════ HERO ═══════════════════════════════════════ -->
+    <section class="hero" aria-label="Welcome">
+      <div class="hero-bg">
+        <img
+          src="https://images.unsplash.com/photo-1604176354204-9268737828e4?w=1600&h=900&fit=crop&q=80"
+          alt="Warm, sunlit boutique interior with curated home goods displayed on wooden shelves"
+          width="1600" height="900"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Berkeley, California</p>
+        <h1 class="hero-title">Arden <em>&</em> Co.</h1>
+        <p class="hero-tagline">Curated Living. Thoughtful Design.</p>
+        <a href="#products" class="btn btn-primary">Explore the Collection</a>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ FEATURED PRODUCTS ═══════════════════════════════════════ -->
+    <section class="products" id="products" aria-labelledby="products-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Curated Finds</p>
+          <h2 id="products-heading">New Arrivals</h2>
+        </div>
+        <div class="product-grid">
+
+          <article class="product-card fade-in">
+            <a href="#" class="product-link" aria-label="View Handwoven Basket — $68">
+              <div class="product-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1616627577385-5c0c4dab55a5?w=600&h=720&fit=crop&q=80"
+                  alt="Handwoven seagrass basket with natural texture"
+                  width="600" height="720" loading="lazy" decoding="async"
+                >
+                <span class="quick-view">Quick View</span>
+              </div>
+              <div class="product-info">
+                <h3>Handwoven Basket</h3>
+                <p class="product-price">$68</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product-card fade-in">
+            <a href="#" class="product-link" aria-label="View Linen Wrap Dress — $185">
+              <div class="product-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d44?w=600&h=720&fit=crop&q=80"
+                  alt="Linen wrap dress in a warm neutral tone"
+                  width="600" height="720" loading="lazy" decoding="async"
+                >
+                <span class="quick-view">Quick View</span>
+              </div>
+              <div class="product-info">
+                <h3>Linen Wrap Dress</h3>
+                <p class="product-price">$185</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product-card fade-in">
+            <a href="#" class="product-link" aria-label="View Artisan Candle Set — $42">
+              <div class="product-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1602607117151-a03bf4e6a9f8?w=600&h=720&fit=crop&q=80"
+                  alt="Set of hand-poured soy candles in ceramic vessels"
+                  width="600" height="720" loading="lazy" decoding="async"
+                >
+                <span class="quick-view">Quick View</span>
+              </div>
+              <div class="product-info">
+                <h3>Artisan Candle Set</h3>
+                <p class="product-price">$42</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="product-card fade-in">
+            <a href="#" class="product-link" aria-label="View Ceramic Mug Duo — $38">
+              <div class="product-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=600&h=720&fit=crop&q=80"
+                  alt="Pair of handcrafted ceramic mugs in earthy glaze"
+                  width="600" height="720" loading="lazy" decoding="async"
+                >
+                <span class="quick-view">Quick View</span>
+              </div>
+              <div class="product-info">
+                <h3>Ceramic Mug Duo</h3>
+                <p class="product-price">$38</p>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ BRAND STORY ═══════════════════════════════════════ -->
+    <section class="story" id="story" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-image fade-in">
+            <img
+              src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=800&h=1000&fit=crop&q=80"
+              alt="Artisan hands shaping pottery on a wheel in a sunlit studio"
+              width="800" height="1000" loading="lazy" decoding="async"
+            >
+          </div>
+          <div class="story-text fade-in">
+            <p class="section-eyebrow">Our Story</p>
+            <h2 id="story-heading">Rooted in Community,<br>Guided by Craft</h2>
+            <p>Arden & Co. began as a simple idea: that the objects we surround ourselves with should tell a story. From our home on Fourth Street in Berkeley, we partner with local artisans and independent makers who share our commitment to thoughtful design and sustainable practice.</p>
+            <p>Every piece in our collection is selected with intention — whether it's a hand-thrown mug from an Oakland ceramicist, a naturally dyed linen dress, or a beeswax candle poured just down the road. We believe in the beauty of things made slowly, with care.</p>
+            <blockquote>
+              <p>"We don't just curate products — we curate a way of living that honors the hands that made them."</p>
+              <cite>— Elena Arden, Founder</cite>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ COLLECTIONS ═══════════════════════════════════════ -->
+    <section class="collections" id="collections" aria-labelledby="collections-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Browse By</p>
+          <h2 id="collections-heading">Collections</h2>
+        </div>
+        <div class="collections-grid">
+
+          <a href="#" class="collection-card fade-in" aria-label="Browse Spring Collection">
+            <div class="collection-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&h=600&fit=crop&q=80"
+                alt="Spring fashion editorial with light fabrics and soft tones"
+                width="800" height="600" loading="lazy" decoding="async"
+              >
+            </div>
+            <div class="collection-label">
+              <h3>Spring Collection</h3>
+              <span class="collection-arrow"><i data-lucide="arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+          <a href="#" class="collection-card fade-in" aria-label="Browse Home & Living collection">
+            <div class="collection-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1616046229478-9901c5536a45?w=800&h=600&fit=crop&q=80"
+                alt="Warm minimalist living room with natural textures and earthy tones"
+                width="800" height="600" loading="lazy" decoding="async"
+              >
+            </div>
+            <div class="collection-label">
+              <h3>Home & Living</h3>
+              <span class="collection-arrow"><i data-lucide="arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+          <a href="#" class="collection-card fade-in" aria-label="Browse Local Artisans collection">
+            <div class="collection-img-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?w=800&h=600&fit=crop&q=80"
+                alt="Artisan ceramics and handmade pottery on a rustic wooden shelf"
+                width="800" height="600" loading="lazy" decoding="async"
+              >
+            </div>
+            <div class="collection-label">
+              <h3>Local Artisans</h3>
+              <span class="collection-arrow"><i data-lucide="arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ JOURNAL ═══════════════════════════════════════ -->
+    <section class="journal" id="journal" aria-labelledby="journal-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">From the Journal</p>
+          <h2 id="journal-heading">Stories & Inspiration</h2>
+        </div>
+        <div class="journal-grid">
+
+          <article class="journal-card fade-in">
+            <a href="#" class="journal-link">
+              <div class="journal-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?w=700&h=500&fit=crop&q=80"
+                  alt="Ceramicist working at a pottery wheel in their Oakland studio"
+                  width="700" height="500" loading="lazy" decoding="async"
+                >
+              </div>
+              <div class="journal-info">
+                <time datetime="2026-03-15">March 15, 2026</time>
+                <h3>Meet the Maker: Oakland Ceramicist</h3>
+                <p>We visited Kira Tanaka's sunlit studio in Fruitvale to learn about her process, her inspirations, and the clay she sources from Northern California.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="journal-card fade-in">
+            <a href="#" class="journal-link">
+              <div class="journal-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=700&h=500&fit=crop&q=80"
+                  alt="Styled spring outfit laid flat with linen and natural accessories"
+                  width="700" height="500" loading="lazy" decoding="async"
+                >
+              </div>
+              <div class="journal-info">
+                <time datetime="2026-02-28">February 28, 2026</time>
+                <h3>Spring Style Guide</h3>
+                <p>Earthy tones, relaxed silhouettes, and natural fibers — our guide to dressing for the season with intention and ease.</p>
+              </div>
+            </a>
+          </article>
+
+          <article class="journal-card fade-in">
+            <a href="#" class="journal-link">
+              <div class="journal-img-wrap">
+                <img
+                  src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=700&h=500&fit=crop&q=80"
+                  alt="Cozy living room with sustainable decor and natural light"
+                  width="700" height="500" loading="lazy" decoding="async"
+                >
+              </div>
+              <div class="journal-info">
+                <time datetime="2026-02-10">February 10, 2026</time>
+                <h3>Sustainable Living at Home</h3>
+                <p>Simple swaps and mindful choices for a home that feels good — inside and out. Our edit of sustainable essentials.</p>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ VISIT US ═══════════════════════════════════════ -->
+    <section class="visit" id="visit" aria-labelledby="visit-heading">
+      <div class="container">
+        <div class="visit-grid">
+          <div class="visit-image fade-in">
+            <img
+              src="https://images.unsplash.com/photo-1604176354204-9268737828e4?w=800&h=600&fit=crop&q=80"
+              alt="Arden & Co. storefront on Fourth Street, Berkeley with warm interior lighting"
+              width="800" height="600" loading="lazy" decoding="async"
+            >
+          </div>
+          <div class="visit-info fade-in">
+            <p class="section-eyebrow">Come Say Hello</p>
+            <h2 id="visit-heading">Visit Us</h2>
+            <p class="visit-welcome">Our doors are always open. Stop by for a cup of tea, browse our latest arrivals, or simply say hello — we love meeting our neighbors.</p>
+            <div class="visit-details">
+              <div class="visit-detail">
+                <i data-lucide="map-pin" aria-hidden="true"></i>
+                <div>
+                  <strong>Address</strong>
+                  <p>2847 Fourth Street<br>Berkeley, CA 94710</p>
+                </div>
+              </div>
+              <div class="visit-detail">
+                <i data-lucide="clock" aria-hidden="true"></i>
+                <div>
+                  <strong>Hours</strong>
+                  <p>Mon – Sat: 10am – 6pm<br>Sunday: 11am – 5pm</p>
+                </div>
+              </div>
+              <div class="visit-detail">
+                <i data-lucide="phone" aria-hidden="true"></i>
+                <div>
+                  <strong>Phone</strong>
+                  <p><a href="tel:+15105550142">(510) 555-0142</a></p>
+                </div>
+              </div>
+              <div class="visit-detail">
+                <i data-lucide="mail" aria-hidden="true"></i>
+                <div>
+                  <strong>Email</strong>
+                  <p><a href="mailto:hello@ardenandco.com">hello@ardenandco.com</a></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════ NEWSLETTER ═══════════════════════════════════════ -->
+    <section class="newsletter" id="newsletter" aria-labelledby="newsletter-heading">
+      <div class="container container-narrow">
+        <div class="newsletter-inner fade-in">
+          <h2 id="newsletter-heading">Join the Arden Community</h2>
+          <p>New arrivals, maker stories, and exclusive offers — delivered to your&nbsp;inbox.</p>
+          <form class="newsletter-form" aria-label="Newsletter signup" onsubmit="event.preventDefault(); this.querySelector('.newsletter-success').hidden = false; this.querySelector('button').textContent = 'Subscribed!';">
+            <div class="newsletter-input-wrap">
+              <label for="newsletter-email" class="sr-only">Email address</label>
+              <input type="email" id="newsletter-email" placeholder="Your email address" required autocomplete="email">
+              <button type="submit" class="btn btn-primary">Subscribe</button>
+            </div>
+            <p class="newsletter-success" hidden>Welcome to the community! We'll be in touch soon.</p>
+            <p class="newsletter-disclaimer">We respect your privacy. Unsubscribe at any time.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════ FOOTER ═══════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <svg width="120" height="24" viewBox="0 0 140 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Arden & Co.">
+            <text x="0" y="22" font-family="'DM Serif Display', serif" font-size="22" fill="currentColor" letter-spacing="1">Arden</text>
+            <text x="76" y="22" font-family="'Work Sans', sans-serif" font-size="11" font-weight="300" fill="currentColor" letter-spacing="3">&amp; CO.</text>
+          </svg>
+          <p>Curated clothing, accessories, home goods, and local artisan products. Proudly Berkeley, CA.</p>
+          <div class="footer-social">
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Instagram"><i data-lucide="instagram" aria-hidden="true"></i></a>
+            <a href="#" target="_blank" rel="noopener noreferrer" aria-label="Follow us on Pinterest"><i data-lucide="pin" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h3>Shop</h3>
+          <ul role="list">
+            <li><a href="#products">New Arrivals</a></li>
+            <li><a href="#collections">Collections</a></li>
+            <li><a href="#">Gift Cards</a></li>
+            <li><a href="#">Sale</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>About</h3>
+          <ul role="list">
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#journal">Journal</a></li>
+            <li><a href="#visit">Visit Us</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul role="list">
+            <li>2847 Fourth Street</li>
+            <li>Berkeley, CA 94710</li>
+            <li><a href="tel:+15105550142">(510) 555-0142</a></li>
+            <li><a href="mailto:hello@ardenandco.com">hello@ardenandco.com</a></li>
+          </ul>
+          <p class="footer-hours">Mon–Sat 10am–6pm &middot; Sun 11am–5pm</p>
+        </div>
+
+      </div>
+
+      <div class="footer-policies">
+        <div class="footer-policy-text">
+          <p><strong>Returns & Exchanges:</strong> Returns accepted within 14 days with receipt. Items must be unworn with tags attached.</p>
+          <p><strong>Shipping:</strong> Free standard shipping on orders over $100. Local Berkeley pickup available.</p>
+          <p>Prices in USD. Tax calculated at checkout. Seller's Permit #SR-CBO-94710 — California Board of Equalization.</p>
+        </div>
+        <div class="footer-legal-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+          <a href="#">Accessibility Statement</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Arden & Co. All rights reserved.</p>
+        <p class="footer-tagline">Proudly Berkeley, CA</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
